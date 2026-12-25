@@ -46,7 +46,6 @@ py file_attente.py
 py mesure.py
 ```
 
-<<<<<<< HEAD
 ## Why Use a `deque`-Based Queue?
 
 Removing the first element from a Python list requires shifting all the remaining elements, so the execution time increases quickly as the list grows.
@@ -83,7 +82,6 @@ The tests check:
 
 ## Project Structure
 
-<<<<<<< HEAD
 - `pile.py`, `file_attente.py`, `liste_chainee.py`: data structure implementations.
 - `parentheses.py`: parentheses balance checker.
 - `mesure.py`: performance comparison.
@@ -104,10 +102,10 @@ The tests check:
 - Maintain a pointer to the tail to make `ajouter_en_queue` a constant-time operation.
 - Add a doubly linked list.
 - Use the stack to evaluate mathematical expressions.
-=======
+
 ## Améliorations futures
 - Ajouter la suppression, la recherche et la taille à la liste chaînée.
 - Garder un pointeur vers la queue pour rendre `ajouter_en_queue` constant.
 - Ajouter une liste doublement chaînée.
 - Utiliser la pile pour évaluer une expression mathématique.
->>>>>>> ad5065ee4bf227ad1ae5e926a2386ec82404dc98
+
