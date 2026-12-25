@@ -1,3 +1,5 @@
+Français | [English](README.md)
+
 # Structures de données
 
 Implémentation en Python de trois structures de données classiques : la pile, la file et la liste chaînée. Un petit programme vérifie aussi si les parenthèses d'un texte sont bien équilibrées, avec la pile.
